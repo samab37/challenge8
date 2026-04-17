@@ -1,16 +1,20 @@
 body {
     font-family: Helvetica, sans-serif;
-    color: #EAE8FF;
-    background: #2D3142;
+    color:  #2C1A3A;
+    background: #FDF8F2;
     padding: 0 40px;
-    text-align: center;
 }
+ h1 {
+    text-align: center;
+    margin-bottom: 0;
+ }
+
 
 nav {
     margin: 40px auto 0 auto;
     width: 250px;
     border-radius: 50px;
-    background: #212431;
+    background: #F5EDE0;
 }
 
 nav ul {
@@ -28,7 +32,7 @@ nav ul li {
 nav ul li a {
     display: inline-block;
     padding: 20px;
-    color: #EAE8FF;
+    color: #2C1A3A;
     text-decoration: none;
     font-size: 1.2em;
 }
@@ -40,11 +44,58 @@ h1 {
 
 h1 strong {
     background: rgb(34,193,195);
-    background: linear-gradient(45deg, rgba(34,193,195,1) 0%, rgba(253,187,45,1) 100%);
+    background: linear-gradient(45deg, #9792E3 0%, #12EAEA 50%, #EA7AF4 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
 img.about {
     opacity: 0.5;
+}
+
+.about {
+    background-color: #F5EDE0;
+    padding: 20px;
+    margin: auto;
+    max-width: 900px;
+    border-radius: 20px;
+    margin-bottom: 60px;
+    border: 2px solid #9792E3;
+}
+
+.saying {
+    text-align: center;
+    font-size: 40px;
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 50px;
+    margin-top: 20px;
+}
+
+.knits {
+    background-color: #F5EDE0;
+    padding: 20px;
+    margin: auto;
+    max-width: 900px;
+    border-radius: 20px;
+    border: 2px solid #9792E3;
+    margin-top: 40px;
+    display: flex;
+}
+
+.photos {
+    width: 300px;
+    border-radius: 20px;
+    border: 2px solid #9792E3;
+    margin-right: 20px;
+}
+
+.viewpattern {
+    background-color: #9792E3;
+    padding: 15px;
+    border-radius: 20px;
+    color: #FDF8F2;
+    margin-top: 20px;
+    display: block;
+    text-align: center;
 }
